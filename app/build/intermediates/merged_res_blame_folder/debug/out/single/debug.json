@@ -1,0 +1,146 @@
+[
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_login.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_home.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_item_participant_checkbox.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/item_participant_checkbox.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/menu_room_menu.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/menu/room_menu.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_splash.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_create_room.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_create_room.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_join_room.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_join_room.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_item_summary.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/item_summary.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_register.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_item_expense.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/item_expense.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_item_room.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/item_room.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/menu_home_menu.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/menu/home_menu.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/drawable_ic_person_small.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/drawable/ic_person_small.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_summary.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_summary.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_room_detail.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_room_detail.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/drawable_ic_email_small.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/drawable/ic_email_small.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_add_expense.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_add_expense.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/layout_activity_email_verification.xml.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/layout/activity_email_verification.xml"
+    },
+    {
+        "merged": "com.example.groupexpensetracker.app-merged_res-40:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.groupexpensetracker.app-main-42:/mipmap-xxhdpi/ic_launcher.webp"
+    }
+]

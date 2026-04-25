@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Single row in the "Split Among" participant list.
+    Place at:  res/layout/item_participant_checkbox.xml
+-->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:paddingStart="4dp"
+    android:paddingEnd="4dp"
+    android:paddingTop="2dp"
+    android:paddingBottom="2dp"
+    android:gravity="center_vertical">
+
+    <CheckBox
+        android:id="@+id/checkbox_member"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:textColor="@color/text_secondary"
+        android:paddingStart="8dp"
+        android:buttonTint="@color/primary"
+        android:ellipsize="end"
+        android:maxLines="1"/>
+
+</LinearLayout>

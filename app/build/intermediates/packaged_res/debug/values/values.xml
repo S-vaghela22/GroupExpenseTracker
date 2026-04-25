@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FF5722</color>
+    <color name="background">#F5F5F5</color>
+    <color name="expense_red">#F44336</color>
+    <color name="income_green">#4CAF50</color>
+    <color name="primary">#3F51B5</color>
+    <color name="primary_dark">#303F9F</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Group Expense Tracker</string>
+    <string name="gcm_defaultSenderId" translatable="false">59066333140</string>
+    <string name="google_api_key" translatable="false">AIzaSyALYYpOE4RhP1P5wiRKkPZ_bHZ4qg4F5uk</string>
+    <string name="google_app_id" translatable="false">1:59066333140:android:b76a8cfe8a68602e320841</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyALYYpOE4RhP1P5wiRKkPZ_bHZ4qg4F5uk</string>
+    <string name="google_storage_bucket" translatable="false">groupexpensetracker-7d59c.firebasestorage.app</string>
+    <string name="project_id" translatable="false">groupexpensetracker-7d59c</string>
+    <style name="Theme.GroupExpenseTracker" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+</resources>

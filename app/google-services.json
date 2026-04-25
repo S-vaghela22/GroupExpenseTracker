@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "59066333140",
+    "project_id": "groupexpensetracker-7d59c",
+    "storage_bucket": "groupexpensetracker-7d59c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:59066333140:android:b76a8cfe8a68602e320841",
+        "android_client_info": {
+          "package_name": "com.example.groupexpensetracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALYYpOE4RhP1P5wiRKkPZ_bHZ4qg4F5uk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
